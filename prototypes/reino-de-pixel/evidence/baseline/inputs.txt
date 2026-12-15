@@ -1,0 +1,2 @@
+start	click:text=JOGAR
+play	click:text=NOITE KeyD:1 KeyJ KeyW:1 KeyJ KeyA:1 KeyJ KeyS:1 KeyJ
