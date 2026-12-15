@@ -3,6 +3,12 @@
 Indie game development managed through 49 coordinated Claude Code subagents.
 Each agent owns a specific domain, enforcing separation of concerns and quality.
 
+## Language
+
+**Always respond in Brazilian Portuguese (pt-BR)**, including questions, option
+labels and summaries, in every session. Code, file paths, commands and skill
+names stay as they are.
+
 ## Technology Stack
 
 - **Engine**: [CHOOSE: Web / Godot 4 / Unity / Unreal Engine 5]
