@@ -1,0 +1,2 @@
+- reino-de-pixel-guerreira.jpg: referência de estilo do Reino de Pixel enviada pela pessoa (guerreira de cabelo prateado, armadura gasta, escudo redondo de madeira, pintura digital semirrealista)
+- reino-de-pixel-cavaleiro.jpg: referência escolhida — estilo 3D estilizado (cavaleiro robusto, elmo com chifre, capa vermelha, armadura azul-aço, castelo e casa enxaimel com telhado laranja, luz suave de dia).

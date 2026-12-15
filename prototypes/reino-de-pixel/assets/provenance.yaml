@@ -1,0 +1,8 @@
+# Where each file came from, one entry per file. The door brought these files in as they
+# were, so each one's origin is unknown until you say: ai (with tool), you, cc0, licensed.
+# - path: index.html         # relative to this game's folder
+#   sha256: <its hash>       # the bytes it came in with
+#   origin: unknown          # ai | bought | cc0 | you | outsourced | template | plugin | licensed | code | unknown
+- path: index.html
+  sha256: 79e66f30070c7351ac6c9cf18d316b39b8b179a28c2589eaef8e5db0bc6e5a05
+  origin: unknown

@@ -1,0 +1,31 @@
+browser	/usr/bin/google-chrome
+time	2026-12-15 16:17:21
+render	cheap
+hookless	no window.game: the game is stepped through its own loop
+ua	HeadlessChrome/158.0.0.0
+scene	0	hookless
+state	0	hookless	{}
+saved	60	localstorage	reino_pixel_v3
+state	1924	hookless	{}
+pressure	none	the game set no number state.margin in play
+steptime	1924	1.111	46.500
+frametime	none	no frame was drawn in play
+done	1924	hookless	stop	32.1	2809
+measured	1280x720
+text	hookless	html	27,11,51,23	18.0	11.79	inside	80
+text	hookless	html	27,35,51,47	18.0	9.82	inside	60
+text	hookless	html	27,59,51,71	18.0	13.82	inside	10
+text	hookless	html	27,84,39,96	18.0	12.79	inside	0
+text	hookless	html	596,11,626,21	15.0	17.81	inside	DIA
+text	hookless	html	566,33,657,46	19.5	17.81	inside	Noite 1
+text	hookless	html	1207,10,1270,19	13.5	17.81	inside	CASTELO
+text	hookless	html	1180,47,1270,56	13.5	17.81	inside	REINO NV 1
+text	hookless	html	1180,83,1270,92	13.5	17.81	inside	HERÓI NV 1
+text	hookless	html	1171,105,1270,114	13.5	17.81	inside	ALDEÕES 4/4
+text	hookless	html	1178,250,1218,258	12.0	12.40	inside	SALVO
+text	hookless	html	502,549,667,560	16.5	6.71	inside	Conselheira Lia
+text	hookless	html	502,574,854,644	16.5	13.27	inside	Majestade! O antigo rei se foi e as noites ficaram perigosas
+text	hookless	html	702,659,862,667	12.0	3.23	inside	TOQUE PARA CONTINUAR
+screen	1924	hookless	e9065c28	drawn
+uncaught	0
+shot	/home/user/Claude-Code-Game-Studios/prototypes/reino-de-pixel/evidence/baseline/play-30s.png	331760
